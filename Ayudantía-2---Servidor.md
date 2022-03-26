@@ -306,8 +306,11 @@ no con lo que está en el repositorio de GitHub**.
 
 Para crear un repositorio pueden dirigirse a [repo.new][repo-new] o
 en la opción de crear repositorio que se encuentra en la esquina
-superior de GitHub. Es importante que **el repositorio creado sea
+superior de GitHub. Es importante que el nombre de la _default branch_ sea `master` y que **el repositorio creado sea
 privado** para evitar copia de entregas.
+
+![Captura de Pantalla 2022-03-26 a la(s) 02 28 18](https://user-images.githubusercontent.com/62019639/160226168-e8dce173-e7bd-48f5-84e8-2158d8650311.png)
+
 
 Para añadir miembros hay que ir a la configuración del
 repositorio (_Settings_), a la sección de administrar acceso
