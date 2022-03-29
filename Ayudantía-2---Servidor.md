@@ -10,7 +10,7 @@
   - [Opción 3: Conectando el sistema de archivos](#opción-3-conectando-el-sistema-de-archivos)
     - [SSHFS en Windows](#sshfs-en-windows)
     - [SSHFS en Unix (Mac y Linux)](#sshfs-en-unix-mac-y-linux)
-  - [Opción 4: Usar repositorio local (no recomendado)](#opción-4-usar-repositorio-local-no-recomendado)
+  - [Opción 4: Usar repositorio local (no recomendado)](#opción-4-usar-repositorio-local)
 - [Trabajo Colaborativo](#trabajo-colaborativo)
   - [Repositorio de Git](#repositorio-de-git)
   - [Trabajar simultáneamente utilizando LiveShare](#trabajar-simultáneamente-utilizando-liveshare)
