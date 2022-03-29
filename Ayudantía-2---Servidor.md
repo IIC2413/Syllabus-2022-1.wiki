@@ -273,7 +273,9 @@ y deberían verlo 2 veces.
 
 Ahora bien, cuando quieran hacer `git pull` o `git push` por primera
 vez, les pedirá que especifiquen a qué rama debe sincronizarse.
-La misma terminal les dirá el comando que deben ejecutar.
+La misma terminal les dirá el comando que deben ejecutar. Debido a un cambio de políticas de seguridad de GitHub, es necesario crear un token de acceso personal para la autenticación de usuario al usar la terminal, para esto puedes revisar [esta página][guia-token].
+
+[guia-token]: https://docs.github.com/es/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token
 
 Cuando quieran añadir archivos, verán que hay un conjunto de archivos
 ocultos sin commitear. Es recomendable agregar un archivo `.gitignore`
