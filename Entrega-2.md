@@ -140,9 +140,9 @@ Ahora, hay que tener mucho cuidado con los datos pues normalmente vamos a trabaj
 
 ```sql
 -- Eliminamos las tablas si es que estas existían antes
-DROP TABLE IF EXISTS personal_tienda;
-DROP TABLE IF EXISTS personal;
-DROP TABLE IF EXISTS tienda;
+DROP TABLE IF EXISTS personal_tienda CASCADE;
+DROP TABLE IF EXISTS personal CASCADE;
+DROP TABLE IF EXISTS tienda CASCADE;
 
 -- Creamos las tablas con sus respectivos atributos
 CREATE TABLE personal(
